@@ -42,7 +42,7 @@ startkits/default
 Before we create are own sub-theme lets take a look under the hood of the default starter kit to get an idea of how it all works.
 
 
-==Create a sub-theme
+== Create a sub-theme
 
 [https://drupal.org/node/1768686](https://drupal.org/node/1768686)
 
@@ -78,7 +78,7 @@ Or, in order to just show the commands provided by Omega:
 drush help --filter=omega
 ---- 
 
-===Available drush commands
+=== Available drush commands
 
 * omega-export (oexp) - Exports the theme settings of a given theme from the database to the .info file.
 * omega-guard (ogre) - Runs guard for the given theme including Compass and LiveReload by default.
@@ -86,13 +86,13 @@ drush help --filter=omega
 * omega-subtheme (osub) - Creates a Omega subtheme.
 * omega-wizard (owiz) - Guides you through a wizard for generating a sub theme.
 
-===Create sub-theme
+=== Create sub-theme
 
 	drush owiz
 
 https://drupal.org/node/1936970
 
-===RVM
+=== RVM
 
 Navigate to your Omega 4.x subtheme directory and run rvm list in the terminal. 
 
