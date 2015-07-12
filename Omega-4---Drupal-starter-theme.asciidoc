@@ -1,4 +1,4 @@
-==Are you ready for Omega 4?
+== Are you ready for Omega 4?
 
 Over the past couple of years I've been used Omega 3 as my base theme of choice. It provides plenty of features to be able to get up and running quickly; creating sub-themes using drush, exporting theme settings to the the info file (thanks to Omega Tools).
 
@@ -6,7 +6,7 @@ Omega provided the best in combining command line functions with a user interfac
 
 All of these features have made Omega 3 the de facto standard for a lot of Drupal themers. 
 
-==What about Omega 4? 
+== What about Omega 4? 
 
 Omega 4 is a bold progression to keep Omega up with the latest best practices, using all that SASS and Compass have to offer. Currently this means to get the best out of the Omega you will need to get your hands dirty in the command line; which in my experience is not a bad thing at all. 
 
