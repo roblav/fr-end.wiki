@@ -1,4 +1,4 @@
-#Are you ready for Omega 4?
+==Are you ready for Omega 4?
 
 Over the past couple of years I've been used Omega 3 as my base theme of choice. It provides plenty of features to be able to get up and running quickly; creating sub-themes using drush, exporting theme settings to the the info file (thanks to Omega Tools).
 
@@ -6,7 +6,7 @@ Omega provided the best in combining command line functions with a user interfac
 
 All of these features have made Omega 3 the de facto standard for a lot of Drupal themers. 
 
-##What about Omega 4? 
+==What about Omega 4? 
 
 Omega 4 is a bold progression to keep Omega up with the latest best practices, using all that SASS and Compass have to offer. Currently this means to get the best out of the Omega you will need to get your hands dirty in the command line; which in my experience is not a bad thing at all. 
 
@@ -18,14 +18,14 @@ All of this experience has provided invaluable knowledge of where web design and
 
 The rest of this article is going to focus on the components of Omega 4 and hopefully make it easier for people to get their head around them. As the saying goes 'How do you eat an elephant? One bite at a time.'
 
-##Assumptions
+==Assumptions
 
 Understanding of Drush and SASS/Compass.
 
 I'm not going to go in to any detail about these two. They have been around long enough that if you were using Omega 3 you should be familiar with Drush and SASS/Compass already.
 
 
-##Omega 4
+==Omega 4
 
 First look at Omega 4 there are just 2 directories in the theme:
 
@@ -42,33 +42,43 @@ startkits/default
 Before we create are own sub-theme lets take a look under the hood of the default starter kit to get an idea of how it all works.
 
 
-##Create a sub-theme
+==Create a sub-theme
 
 [https://drupal.org/node/1768686](https://drupal.org/node/1768686)
 
 Disable omega_tools
 
+----
 drush dis omega_tools
+----
 
 https://drupal.org/node/1936978
 
+----
 drush cc drush
 
 drush dl omega --destination=profiles/concern/themes/custom
+----
 
 Drush has an internal cache that you may have to clear in order to make use of the Omega related commands. The following command clears the internal Drush cache.
 
+----
 drush cc drush
+----
 
 Now, you can list the available commands.
 
+----
 drush help
+----
 
 Or, in order to just show the commands provided by Omega:
 
+----
 drush help --filter=omega
+---- 
 
-###Available drush commands
+===Available drush commands
 
 * omega-export (oexp) - Exports the theme settings of a given theme from the database to the .info file.
 * omega-guard (ogre) - Runs guard for the given theme including Compass and LiveReload by default.
@@ -76,13 +86,13 @@ drush help --filter=omega
 * omega-subtheme (osub) - Creates a Omega subtheme.
 * omega-wizard (owiz) - Guides you through a wizard for generating a sub theme.
 
-###Create sub-theme
+===Create sub-theme
 
 	drush owiz
 
 https://drupal.org/node/1936970
 
-###RVM
+===RVM
 
 Navigate to your Omega 4.x subtheme directory and run rvm list in the terminal. 
 
