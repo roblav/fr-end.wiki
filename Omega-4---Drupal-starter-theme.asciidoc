@@ -18,14 +18,14 @@ All of this experience has provided invaluable knowledge of where web design and
 
 The rest of this article is going to focus on the components of Omega 4 and hopefully make it easier for people to get their head around them. As the saying goes 'How do you eat an elephant? One bite at a time.'
 
-==Assumptions
+== Assumptions
 
 Understanding of Drush and SASS/Compass.
 
 I'm not going to go in to any detail about these two. They have been around long enough that if you were using Omega 3 you should be familiar with Drush and SASS/Compass already.
 
 
-==Omega 4
+== Omega 4
 
 First look at Omega 4 there are just 2 directories in the theme:
 
