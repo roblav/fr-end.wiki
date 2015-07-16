@@ -1,0 +1,5 @@
+Keyboard short cuts
+
+Go to line number
+
+Ctrl + G
