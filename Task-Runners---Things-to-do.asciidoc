@@ -18,8 +18,23 @@ http://24ways.org/2013/grunt-is-not-weird-and-hard/
 
 You might level up by simply understanding more about Grunt itself:
 
-Read Grunt Boilerplate by Mark McDonnell.
-Read Grunt Tips and Tricks by Nicolas Bevacqua.
-Organize your Gruntfile.js by splitting it up into smaller files.
-Check out other people’s and projects’ Gruntfile.js.
-Learn more about Grunt by digging into its source and learning about its API.
+- Read Grunt Boilerplate by Mark McDonnell.
+- Read Grunt Tips and Tricks by Nicolas Bevacqua.
+- Organize your Gruntfile.js by splitting it up into smaller files.
+- Check out other people’s and projects’ Gruntfile.js.
+- Learn more about Grunt by digging into its source and learning about its API.
+
+Installing gulp plugins
+We are going to install some plugins to achieve the following tasks:
+
+- Sass compile (gulp-ruby-sass)
+- Autoprefixer (gulp-autoprefixer)
+- Minify CSS (gulp-minify-css)
+- JSHint (gulp-jshint)
+- Concatenation (gulp-concat)
+- Uglify (gulp-uglify)
+- Compress images (gulp-imagemin)
+- LiveReload (gulp-livereload)
+- Caching of images so only changed images are compressed (gulp-cache)
+- Notify of changes (gulp-notify)
+- Clean files for a clean build (del)
