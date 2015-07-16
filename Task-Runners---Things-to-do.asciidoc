@@ -24,6 +24,8 @@ You might level up by simply understanding more about Grunt itself:
 - Check out other people’s and projects’ Gruntfile.js.
 - Learn more about Grunt by digging into its source and learning about its API.
 
+https://markgoodyear.com/2014/01/getting-started-with-gulp/
+
 Installing gulp plugins
 We are going to install some plugins to achieve the following tasks:
 
@@ -38,3 +40,7 @@ We are going to install some plugins to achieve the following tasks:
 - Caching of images so only changed images are compressed (gulp-cache)
 - Notify of changes (gulp-notify)
 - Clean files for a clean build (del)
+
+$ npm install gulp-ruby-sass gulp-autoprefixer gulp-minify-css gulp-jshint gulp-concat gulp-uglify gulp-imagemin gulp-notify gulp-rename gulp-livereload gulp-cache del --save-dev
+
+We can auto load all installed plugins like in Grunt, but for the purpose of this post we’ll stick to the manual method.
