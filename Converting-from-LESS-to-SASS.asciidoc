@@ -1,0 +1,90 @@
+What’s the plan?
+
+Setup the sass directory
+Setup RVM environment
+
+Getting started
+
+Create a test project a test project in the current directory:
+
+# compass create
+
+This will create this:
+
+├── config.rb
+├── sass
+│   ├── ie.scss
+│   ├── print.scss
+│   └── screen.scss
+└── stylesheets
+    ├── ie.css
+    ├── print.css
+    └── screen.css
+
+Or to change the name of the css directory:
+
+# compass create --sass-dir=sass --css-dir=css
+
+RVM
+
+I actually get an error when I run this:
+
+# `default_gemfile': Could not locate Gemfile (Bundler::GemfileNotFound)
+
+Compass and SASS are ruby gems. I need to get my environment setup.
+
+Project Specific Ruby and Gems
+
+
+Create these 2 files
+.ruby-gemset - This file contains the name of our gemset
+{project-name}
+
+.ruby-version - This file specifies the version of Ruby we want to use.
+2.1.0
+
+As long as you've already setup rvm that's it, you will have project specific environment to manage your gems.
+
+To check it’s setup properly, in terminal move out of the theme directory and then move back into the theme directory. The gemset we named in .ruby-gemset is created:
+
+ruby-2.1.0 - #gemset created /Users/robert_lavender/.rvm/gems/ruby-2.1.0@bahamas
+ruby-2.1.0 - #generating bahamas wrappers...........
+
+Useful commands
+
+List all the gemsets.
+$ rvm gemset list_all
+
+Check the local gems.
+$ gem list
+Gem file versions
+
+In an effort to prevent problems with different versions of SASS and Compass a Gemfile has been created.
+Read: http://atendesigngroup.com/blog/managing-compass-extensions-bundler
+
+Install bundler
+
+$ gem install bundler
+
+Update gem files
+
+Make sure the versions of your gem files you have installed meet the version requirements.
+
+$ bundle install
+
+Note: If you get a network error like this one:
+# Network error while fetching https://rubygems.org
+Change the source in your Gemfile from  https://rubygems.org to  http://rubygems.org
+
+
+Now that’s working I can run this again:
+
+$ compass create --sass-dir=sass --css-dir=css
+
+Boom!
+
+Copy Paste
+
+Copy and paste styles from the less files to the scss files.
+
+At this point it’s a good opportunity to reorganise the structure of the files. I have a particular organisational file structure that I like to use, breaking down files into lots of of smaller files to group like styles together. I then use SASS Globbing to import all of the files in child folders back into the main scss file i.e. screen.scss
